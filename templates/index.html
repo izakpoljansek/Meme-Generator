@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="sl">
+<head>
+    <meta charset="utf-8">
+    <title>Meme Generator</title>
+</head>
+<body>
+    <h1>Meme Generator</h1>
+    <form method="post" enctype="multipart/form-data">
+        <div>
+            <label>Slika:</label>
+            <input type="file" name="image" accept="image/*" required>
+        </div>
+        <div>
+            <label>Zgornji tekst:</label>
+            <input type="text" name="top_text">
+        </div>
+        <div>
+            <label>Spodnji tekst:</label>
+            <input type="text" name="bottom_text">
+        </div>
+        <button type="submit">Generiraj meme</button>
+    </form>
+</body>
+</html>
