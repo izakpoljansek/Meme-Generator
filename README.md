@@ -1,4 +1,4 @@
-# 🖼️ Meme Generator (Flask + Docker)
+# Meme Generator (Flask + Docker)
 
 Preprosta spletna aplikacija za generiranje memov, razvita v Pythonu (Flask + Pillow) in zapakirana v Docker kontejner.  
 Uporabnik naloži sliko, vnese zgornji in spodnji tekst, aplikacija pa vrne generiran meme.
